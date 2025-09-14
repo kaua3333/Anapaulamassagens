@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ana Paula Massagem</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-rose-50 via-white to-rose-100 font-sans text-gray-800">
+  <!-- Header -->
+  <header class="max-w-6xl mx-auto px-6 py-8 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-gradient-to-br from-rose-300 via-amber-200 to-rose-100 flex items-center justify-center shadow-md">
+        <span class="font-serif text-xl">𝓐</span>
+      </div>
+      <div>
+        <h1 class="text-xl font-semibold">Ana Paula Massagem</h1>
+        <p class="text-sm text-gray-500">Toque que transforma</p>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 items-center text-sm">
+      <a class="hover:underline" href="#servicos">Serviços</a>
+      <a class="hover:underline" href="#agende">Agende</a>
+      <a class="hover:underline" href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+    <section>
+      <h2 class="text-4xl md:text-5xl font-serif leading-tight">Renasça no toque — experiências de massagem premium.</h2>
+      <p class="mt-4 text-gray-600">Tratamentos personalizados em ambiente sofisticado, pensados para restaurar corpo e mente.</p>
+
+      <div class="mt-6 flex gap-4">
+        <a href="#agende" class="inline-flex items-center gap-3 bg-rose-600 text-white px-5 py-3 rounded-2xl shadow hover:opacity-95">Agendar Horário</a>
+        <a href="#servicos" class="inline-flex items-center gap-2 border px-4 py-3 rounded-2xl text-sm">Ver Serviços</a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-3 gap-4 text-center text-sm text-gray-600">
+        <div>
+          <div class="text-lg font-semibold">45+</div>
+          Sessões semanais
+        </div>
+        <div>
+          <div class="text-lg font-semibold">5*</div>
+          Avaliado pelos clientes
+        </div>
+        <div>
+          <div class="text-lg font-semibold">Local exclusivo</div>
+          Agende e visite
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking card -->
+    <aside class="bg-white rounded-3xl shadow-xl p-8 ring-1 ring-rose-50">
+      <h3 id="agende" class="text-2xl font-semibold">Agende sua sessão</h3>
+      <p class="text-sm text-gray-500 mt-1">Escolha data, horário e tipo de massagem — confirmamos por WhatsApp.</p>
+
+      <form class="mt-6 grid gap-3" onsubmit="enviarWhatsApp(event)">
+        <input id="nome" type="text" placeholder="Seu nome" class="border rounded-xl px-3 py-2" required>
+        <input id="telefone" type="tel" placeholder="Seu telefone" class="border rounded-xl px-3 py-2" required>
+        <input id="data" type="date" class="border rounded-xl px-3 py-2" required>
+        <input id="hora" type="time" class="border rounded-xl px-3 py-2" required>
+        <select id="tipo" class="border rounded-xl px-3 py-2">
+          <option>Relaxante</option>
+          <option>Terapêutica</option>
+          <option>Pós-treino</option>
+          <option>Drenagem linfática</option>
+        </select>
+        <textarea id="obs" placeholder="Observações (opcional)" class="border rounded-xl px-3 py-2 min-h-[80px]"></textarea>
+        <button type="submit" class="bg-rose-600 text-white px-5 py-2 rounded-2xl shadow">Confirmar</button>
+      </form>
+
+      <div class="mt-6 text-sm text-gray-500">
+        <strong>Atendemos:</strong> segunda a sábado — 9:00 às 20:00
+      </div>
+    </aside>
+  </main>
+
+  <!-- Services -->
+  <section id="servicos" class="max-w-6xl mx-auto px-6 py-12">
+    <h3 class="text-3xl font-serif">Nossos serviços</h3>
+    <p class="text-gray-600 mt-2">Protocolos desenvolvidos com óleos premium e rotina de conforto.</p>
+
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <article class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+        <h4 class="font-semibold">Massagem Relaxante</h4>
+        <p class="text-sm text-gray-500 mt-2">Alívio de tensão e redução de estresse — 60min.</p>
+      </article>
+      <article class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+        <h4 class="font-semibold">Terapêutica</h4>
+        <p class="text-sm text-gray-500 mt-2">Foco em pontos de dor e recuperação muscular — 60min.</p>
+      </article>
+      <article class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition">
+        <h4 class="font-semibold">Drenagem Linfática</h4>
+        <p class="text-sm text-gray-500 mt-2">Melhora da circulação e redução de inchaço — 50min.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Testimonials + Contact -->
+  <section class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-8">
+    <div>
+      <h4 class="text-2xl font-serif">Depoimentos</h4>
+      <blockquote class="bg-white p-4 rounded-xl shadow mt-4">“Melhor massagem da cidade — atendimento impecável.” — Ana P.</blockquote>
+      <blockquote class="bg-white p-4 rounded-xl shadow mt-4">“Ambiente chique e relaxante. Voltarei sempre.” — Ricardo M.</blockquote>
+    </div>
+
+    <div id="contato" class="bg-white rounded-2xl p-6 shadow-sm">
+      <h4 class="font-semibold">Contato & Local</h4>
+      <p class="text-sm text-gray-500 mt-2">Rua das Flores, 123 — Centro</p>
+      <p class="mt-4 text-sm"><strong>Telefone:</strong> (31) 9 9925-6890</p>
+    </div>
+  </section>
+
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-center text-sm text-gray-500">
+    © 2025 Ana Paula Massagem — Toque que transforma
+  </footer>
+
+  <script>
+    function enviarWhatsApp(event) {
+      event.preventDefault();
+      const nome = document.getElementById('nome').value;
+      const telefone = document.getElementById('telefone').value;
+      const data = document.getElementById('data').value;
+      const hora = document.getElementById('hora').value;
+      const tipo = document.getElementById('tipo').value;
+      const obs = document.getElementById('obs').value;
+      
+      const mensagem = `Olá, Ana Paula!%0AUm novo agendamento foi solicitado:%0A%0ANome: ${nome}%0ATelefone: ${telefone}%0AData: ${data}%0AHorário: ${hora}%0ATipo: ${tipo}%0AObservações: ${obs}`;
+      
+      window.open(`https://wa.me/5531999256890?text=${mensagem}`, '_blank');
+    }
+  </script>
+</body>
+</html>
